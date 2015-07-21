@@ -40,6 +40,8 @@ Cada curso é mapeado como um arquivo JSON e tem a seguinte estrutura
 
 `{estagio}` : Créditos dessa disciplina que são de estágio
 
+`[minCreditos] = 0` :  Quantidade mínima de créditos cursados para liberar essa disciplina
+
 `{requisitos}` : Lista de ids de disciplinas que são necessárias para que essa matéria seja liberada
 
 `{coRequisitos}` : Lista de ids de disciplinas que precisam ser feitas simultaneamente
