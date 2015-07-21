@@ -8,7 +8,6 @@ Chave opcional : [chave] = valor default
 
 Cada curso é mapeado como um arquivo JSON e tem a seguinte estrutura
 
-***
 ## Curso
 
 `{nome}` : Nome do curso para ser exibido dentro do programa
@@ -17,7 +16,6 @@ Cada curso é mapeado como um arquivo JSON e tem a seguinte estrutura
 
 `{disciplinas}` : lista com todas as disciplinas que existem no curso
 
-***
 ## Conjunto
 
 `{nome}` : Nome do conjunto de disciplinas. Precisa ser único
@@ -26,7 +24,6 @@ Cada curso é mapeado como um arquivo JSON e tem a seguinte estrutura
 
 `{creditos}` : Número de créditos que aluno tem que fazer desse conjunto
 
-***
 ## Disciplina
 
 `{id}` : Chave identificadora da disciplina. Precisa ser única
@@ -50,7 +47,7 @@ Cada curso é mapeado como um arquivo JSON e tem a seguinte estrutura
 `{dispensadaPor}` : Lista de ids de disciplinas que dão dispensa a essa disciplina
 
 `{taxonomia}` : Objeto que contém chaves para a ferramenta de filtragem do programa
-***
+
 #### Taxonomia
 
 `{perfil}` : O número do perfil que essa disciplina se enquadra. 0 se ela for independente de perfil
