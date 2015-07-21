@@ -10,11 +10,11 @@ Cada curso é mapeado como um arquivo JSON e tem a seguinte estrutura
 
 ## Curso
 
-`{nome}` : Nome do curso para ser exibido dentro do programa
+`{nome}` :        Nome do curso para ser exibido dentro do programa
 
-`{conjuntos}` : lista com todos os conjuntos de disciplinas que existem no curso
+`{conjuntos}` :   Lista com todos os conjuntos de disciplinas que existem no curso
 
-`{disciplinas}` : lista com todas as disciplinas que existem no curso
+`{disciplinas}` : Lista com todas as disciplinas que existem no curso
 
 ## Conjunto
 
