@@ -56,4 +56,4 @@ Cada curso é mapeado como um arquivo JSON e tem a seguinte estrutura
 `{...}` : É possível colocar qualquer chave a mais para criar separadores na hora da pesquisar por disciplinas. Caso seja colocado aqui '"areaNorte": true' e durante a pesquisa digitarem 'areaNorte', o programa irá criar esse separador. Não é necessário que todas as disciplinas tenham as mesmas taxonomias.
 
 ***
-[#Exemplos](https://github.com/0tho/Pogad/tree/master/src/config/cursos)
+#[Exemplos](https://github.com/0tho/Pogad/tree/master/src/config/cursos)
