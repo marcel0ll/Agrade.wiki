@@ -1,11 +1,15 @@
-## Legenda
+# Legenda
 Chave obrigatória : {chave} 
 Chave opcional : [chave] = valor default 
+
+***
+# Formato do arquivo
+
 
 Cada curso é mapeado como um arquivo JSON e tem a seguinte estrutura
 
 ***
-### Curso
+## Curso
 
 `{nome}` : Nome do curso para ser exibido dentro do programa
 
@@ -14,7 +18,7 @@ Cada curso é mapeado como um arquivo JSON e tem a seguinte estrutura
 `{disciplinas}` : lista com todas as disciplinas que existem no curso
 
 ***
-### Conjunto
+## Conjunto
 
 `{nome}` : Nome do conjunto de disciplinas. Precisa ser único
 
@@ -23,7 +27,7 @@ Cada curso é mapeado como um arquivo JSON e tem a seguinte estrutura
 `{creditos}` : Número de créditos que aluno tem que fazer desse conjunto
 
 ***
-### Disciplina
+## Disciplina
 
 `{id}` : Chave identificadora da disciplina. Precisa ser única
 
