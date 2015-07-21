@@ -1,3 +1,9 @@
+# Observações
+
+Leia todos os passos antes de começar o procedimento.
+
+O código que você terá que executar NÃO é malicioso e não lerá NENHUMA informação sua nem fará NADA no seu PROGRAD. O script somente minera as informações do seu curso e as coloca em um formato para ser usado pelo programa. Caso não acredite, peça para alguém que entenda Javascript (provavelmente alguém da Computação) verifica-lo antes de continuar.
+
 ## 1
 
 Abra o prograd usando o Chrome e entre na sua conta
