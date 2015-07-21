@@ -1,5 +1,7 @@
 # Legenda
+
 Chave obrigatória : {chave} 
+
 Chave opcional : [chave] = valor default 
 
 ***
