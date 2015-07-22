@@ -18,7 +18,7 @@ Abra o console de desenvolvedor. (Aperte f12 ou ctrl+shift+i ou clique em opçõ
 
 ## 4
 
-Copie esse [código](https://raw.githubusercontent.com/0tho/Pogad/master/misc/dataMining.js)
+Copie esse <a href="https://raw.githubusercontent.com/0tho/Pogad/master/misc/dataMining.js" target="_blank">código</a>
 
 ## 5
 
