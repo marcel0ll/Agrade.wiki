@@ -14,7 +14,7 @@ Abra o link 'Grade de um aluno específico'
 
 ## 3
 
-Abra o console de desenvolvedor. (Aperte f12 ou ctrl+shift+i ou clique em opções > mais ferramentas > ferramentas de desenvolvedo)
+Abra o console de desenvolvedor. (Aperte f12 ou ctrl+shift+i ou clique em opções > mais ferramentas > ferramentas de desenvolvedor)
 
 ## 4
 
